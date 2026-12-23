@@ -38,6 +38,6 @@ The recovery feature works as follows:
 * In the frontend, the user will see a link below the login form that leads to the recovery form.
 * In the recovery form, the user can add his email.
 * The system will send an email with a recovery link if it finds the email in the user database.
-* The link will be valid for 1 day.
+* The link will be valid for 1 hour.
 * The link will open a form where the user can enter a new password.
 

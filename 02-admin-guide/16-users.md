@@ -4,6 +4,10 @@ Typemill provides intuitive and effective user management. You can create users,
 
 ![Screenshot of the user management in Typemill](media/live/user-management.webp){.center loading="lazy" width="819" height="385"}
 
+## API Access
+
+Admins can grant a user access to the [Typemill API](/api/introduction) with the **API access** checkbox in the user's profile. API calls authenticate with Basic Authentication using the username and password of the user. To copy a ready-made `Authorization` header (for example for the MCP connector in Claude), the user can type or generate a new password in the profile and click the **basic auth** button below the password field. The generated string works only after the profile was saved, and only while API access is active for the user.
+
 ## User Roles and User Rights
 
 Typemill offers several standard user roles with varying rights. If you have admin rights, you can change a user's role in the user management section:

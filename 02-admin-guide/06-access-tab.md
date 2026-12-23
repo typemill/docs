@@ -14,5 +14,10 @@ In the access tab, you can activate and configure access restrictions for the we
 | Wrap Restriction Notice | Enclose the restriction notice in a notice-4 element, which can be styled as a special box. | 
 | Redirect after login for users with admin rights | Redirect users with admin rights to a specified page after login. The default is the content editor. Options include system page, editor page, account page, and homepage. | 
 | Redirect after login for users with edit rights | Redirect users with edit rights to a specified page after login. The default is the content editor. Options include editor page, account page, and homepage. | 
-| Redirect after login for users without edit rights | Redirect users without edit rights to a specified page after login. The default is the account settings. Options include account page and homepage. |
+| Redirect after login for users without edit rights | Redirect users without edit rights to a specified page after login. The default is the account settings. Options include account page and homepage. | 
 
+## Restrict a whole folder
+
+If you activate the **Page Restriction** option, you can place a restriction on a folder as well. Open the metadata tab of a folder (the folder index page in the author area). The same *Access & Rights* fieldset that you can use on regular pages is available there too.
+
+If you activate the **Hide Restricted Pages** option, then the page itself and all subpages (if the restricted page is a folder) will return a 404 page for unauthorized users.

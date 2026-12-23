@@ -8,5 +8,5 @@ In the password tab, you can activate and configure the password recovery featur
 |:---|:---|
 | Recover password | Activate a password recovery in the login form. A mail from address is required for this feature. Send a test email before you use this feature. | 
 | Email subject | Add a subject for the recovery email. | 
-| Text before recovery link | Add a text that will appear in the email body before the recovery link. The recovery link will be active for 24 hours. |
+| Text before recovery link | Add a text that will appear in the email body before the recovery link. The recovery link will be active for 1 hour. |
 

@@ -44,6 +44,10 @@ All API routes require authentication. Without valid credentials, every call ret
 
 No `Referer` header is required for API calls, so server-side scripts and command-line tools like curl work out of the box.
 
+### Copy the Basic Auth header from your profile
+
+Some tools (for example the MCP connector in Claude) ask for a ready-made `Authorization` header instead of a username and password. You can create it in your user profile: type or generate a **new password**, click the **basic auth** button below the password field, and copy the generated string. It contains `username:password` as a base64-encoded value. The string works only after you saved the profile with the new password, and only if API access is activated for your account. Treat the string like your password: base64 is an encoding, not encryption.
+
 ## Request bodies
 
 Endpoints with the methods `POST`, `PUT` and `DELETE` accept parameters in the request body. You can send the body either as **JSON** (`Content-Type: application/json`) or as **form-encoded** data (`Content-Type: application/x-www-form-urlencoded`) — both formats work for all HTTP methods.
